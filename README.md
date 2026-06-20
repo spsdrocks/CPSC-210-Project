@@ -1,5 +1,9 @@
 # Passecure
 
+## Attribution
+
+This project was completed as a part of UBC's CPSC 210 course. All code and ideas are made by me through the inspiration of what the class taught me. Some features and/or decisions were made to align with the projects guidelines although I would change little if guidelines were ignored.
+
 ## Local and Secure Password Manager
 
 The project that I will create is a **password manager**. In short, it is a place to securely store all of your passwords so that you do not need to remember them. You will be able to **add**, **view**, **remove**, and **edit** passwords. Within each password entry there will be a space for the **password**, the **email/username**, and the **location** the password is used. 
